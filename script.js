@@ -107,7 +107,7 @@ function openDetail(id, trigger) {
     links.append(group);
     caseContent.append(links);
   }
-  caseDialog.querySelector('.case-kicker').textContent = data.related || !data.problem ? 'Experience details' : 'Project case study';
+  caseDialog.querySelector('.case-kicker').textContent = data.related || !data.problem ? 'Experience details' : 'Project details';
   if (!alreadyOpen) {
     caseDialog.showModal();
     document.body.classList.add('case-open');
