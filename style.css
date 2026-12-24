@@ -120,3 +120,81 @@ body.case-open { overflow: hidden; }
   .contact-options { border-left: 0; border-top: 1px solid #e9d9cb; padding: 24px 0 0; }
   .contact-options .contact-links { gap: 12px; }
 }
+
+/* Spacious typography, readable controls and responsive layout. */
+:root{--reading-body:1.25rem;--reading-intro:1.375rem;--reading-ui:1.125rem;--reading-meta:1rem;--reading-card-title:1.75rem;--reading-subtitle:1.4375rem;--reading-line:1.75;--muted:#524d47;--accent:#84502d}
+:root body{font-size:var(--reading-body);line-height:var(--reading-line)}
+:root .hero-description{font-size:var(--reading-intro);line-height:var(--reading-line);max-width:510px}
+:root .section-heading>p,
+:root .about-intro>p:not(.eyebrow),
+:root .contact-inner p:not(.eyebrow),
+:root .approach-item p,
+:root .skill-card>p,
+:root .case-overview,
+:root .case-section p,
+:root .case-section li{font-size:var(--reading-body);line-height:var(--reading-line);color:var(--muted)}
+:root .eyebrow,
+:root .project-type,
+:root .project-highlight small,
+:root .hero-meta,
+:root .timeline-label,
+:root .case-meta,
+:root .case-kicker,
+:root .case-metric span,
+:root .site-footer p{font-size:var(--reading-meta);line-height:1.55}
+:root .eyebrow{letter-spacing:.09em}
+:root .nav a,
+:root .resume-link,
+:root .button,
+:root .text-link,
+:root .detail-link,
+:root .repo-link,
+:root .social-links a,
+:root .site-footer a:not(.wordmark),
+:root .case-related a,
+:root .case-related button{font-size:var(--reading-ui);line-height:1.45;font-weight:650;min-height:44px;display:inline-flex;align-items:center}
+:root .nav a,
+:root .site-footer a:not(.wordmark){color:var(--ink)}
+:root .tags span{font-size:var(--reading-meta);line-height:1.5;color:var(--ink);padding:5px 10px}
+:root .project-highlight strong,
+:root .timeline-item.has-detail .experience-highlight{font-size:var(--reading-body);line-height:1.5}
+:root .project h3,
+:root .timeline-item h3{font-size:var(--reading-card-title);letter-spacing:-.025em;line-height:1.25;overflow-wrap:anywhere}
+:root .skill-card h3,
+:root .approach-item h3,
+:root .case-section h3{font-size:var(--reading-subtitle);line-height:1.35}
+:root .case-metric strong{font-size:30px}
+:root .project-info{padding:27px}
+:root .case-dialog{width:min(850px,calc(100% - 32px))}
+:root .case-close,
+:root .menu-toggle{min-width:44px;min-height:44px}
+:root .detail-link,
+:root .repo-link,
+:root .text-link{text-decoration:underline;text-underline-offset:4px}
+:root a:focus-visible,
+:root button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+:root .primary:hover{background:var(--ink)}
+:root .project:hover{transform:none}
+:root .section-wrap{max-width:1280px}
+:root .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+:root .projects{gap:30px}
+:root .project-info{padding:30px}
+:root .skill-card{padding:28px}
+:root .nav{gap:20px}
+@media(max-width:920px) {
+:root .menu-toggle{display:block}
+:root .resume-link{margin-left:auto}
+:root .nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:14px 20px;flex-direction:column;gap:0}
+:root .nav.open{display:flex}
+:root .nav a{padding:11px 5px}
+:root .projects{grid-template-columns:1fr}
+}
+@media(max-width:620px) {
+:root .resume-link{font-size:14px;padding:7px 9px}
+:root .project-info{padding:23px}
+:root .skills-grid{grid-template-columns:1fr}
+:root .section-heading>p{max-width:100%}
+:root .case-dialog{width:calc(100% - 16px)}
+:root .case-metric strong{font-size:24px}
+:root .hero-meta span+span{border:0;padding-left:0}
+}
